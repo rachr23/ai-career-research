@@ -42,7 +42,7 @@ A **user story** describes what a visitor wants to do on my portfolio and why, f
 - LinkedIn: www.linkedin.com/in/rachell-rivera-36892626b
 - Project repository 1 (career research and portfolio): https://github.com/rachr23/ai-career-research
 - Project repository 2 (UNFORM): https://github.com/rachr23/is117-brand-studio
-- Project repository 3: **name and URL to confirm**
+- Project repository 3 (Still Coffee group project, in development): https://github.com/rachr23/still-coffee
 - Résumé: https://rachr23.github.io/ai-career-research/Rachell%20Rivera%20Resume.pdf (PDF uploaded; portfolio button added, pending live-site verification) 
 
 ## Visual choices and honest persuasion
@@ -65,7 +65,7 @@ Keep plain HTML/CSS for the portfolio page and VitePress for the existing resear
 ## Change and open-issue note
 
 **Changed:** Added this portfolio plan comparing two approaches and defining five user stories, essential features, and observable checks.  
-**Open:** Third project repository and peer-review evidence need completion; verify the résumé and LinkedIn links on the published site.
+**Open:** Group project contributions are in progress and peer-review evidence needs completion; verify the résumé and LinkedIn links on the published site.
 
 **AI assistance:** AI helped draft and structure this plan. I will review the claims, verify links, and record actual feedback and tests before submitting.
 
@@ -114,6 +114,8 @@ I read and revised these suggestions against my goals rather than automatically 
 
 A classmate opened [Issue #1: Make the research sections in the README clickable](https://github.com/rachr23/ai-career-research/issues/1). They observed that the README lists sections as plain text and suggested direct links. **Decision: implemented in commit [`cf11fdc`](https://github.com/rachr23/ai-career-research/commit/cf11fdc86ea48babcdfe2dedb10488c250156f75)**, because this makes it easier for recruiters and classmates to inspect evidence quickly. The README change references `#1` in the commit. The reviewer has been asked to retry the navigation before the issue is closed.
 
+**The Still Coffee group project now has its own repository:** [still-coffee](https://github.com/rachr23/still-coffee). The shop is a prototype; team contributions and review are still in progress.
+
 **Separate classmate story test still needed:** Ask a classmate to paraphrase Story 2 (finding a group project's code on a phone) and try its links; record their exact observation and the change I make. Do not report this as complete until the classmate actually tests it.
 
 ## Remaining verification log
@@ -125,5 +127,5 @@ A classmate opened [Issue #1: Make the research sections in the README clickable
 | Actual React documentary viewing | Student to complete |
 | Keyboard and phone checks | Planned; results not yet recorded |
 | Real LinkedIn, résumé, and project links on the portfolio page | Need live verification and any corrections |
-| Group project repository link | Need the actual URL |
+| Group project repository link | Added: Still Coffee; prototype under development |
 | Classmate user-story test and reviewer retry | Requested/pending; no outcome claimed |
