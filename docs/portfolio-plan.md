@@ -68,3 +68,62 @@ Keep plain HTML/CSS for the portfolio page and VitePress for the existing resear
 **Open:** Third project repository and peer-review evidence need completion; verify the résumé and LinkedIn links on the published site.
 
 **AI assistance:** AI helped draft and structure this plan. I will review the claims, verify links, and record actual feedback and tests before submitting.
+
+## Additional layout and build-tool comparison
+
+**Layout A — single-page portfolio (chosen):** An introduction, About, Projects, and Contact in one scrolling page. A recruiter can quickly scan my qualifications without opening many pages.
+
+**Layout B — multi-page portfolio:** Separate About, Projects, and Résumé pages allow more detailed write-ups, but add clicks and more navigation work. I chose Layout A for now because it is simpler for busy readers. A separate project-details page can be added later if a project needs deeper explanation.
+
+**Tools considered:** Plain HTML/CSS with VitePress for my research site versus React with a framework such as Next.js. React supports reusable interactive components and state, while my existing mostly static portfolio can be maintained with HTML/CSS and hosted on GitHub Pages without a new application framework. If I later add interactive dashboards, I could evaluate React and Next.js again. GitHub Pages is a static host, so any future framework would need a compatible static export or different hosting. I checked that these decisions match my repository structure, but I have not yet implemented a React version.
+
+**First build priority:** Correct, visible links to the résumé, professional profiles, and all three project repositories. **Later:** Interactive analytics case studies once I have real work to present.
+
+## React documentary connection
+
+One React concept relevant to my site is a **component**, a reusable interface element. If I rebuilt my portfolio in React, each project card could be a `ProjectCard` component with a title, short description, and repository link. This would keep the presentation consistent as I add projects. **State** would be useful if I later added a filter that switches between business, data, and web projects: the selected filter is information that changes when a visitor clicks. My current HTML/CSS page does not require React state. This is my application of the course's React concepts; it is not a claim about a specific scene or quote from the documentary. I still need to watch the assigned video and adjust this section to reflect a point I actually learned from it.
+
+## Accessibility, mobile use, privacy, and recovery plan
+
+- **Keyboard:** Press Tab from the top of the page and confirm that every navigation, project, résumé, GitHub, and LinkedIn link can be focused and activated with Enter. Verify that focus is visible.
+- **Phone:** Open the published page at a narrow screen width and tap the project links and résumé. Check for horizontal scrolling, clipped text, unreadable cards, and difficult-to-tap links.
+- **Privacy:** Publish only contact details and documents I have chosen to make public. Keep private career reflection and class-only discussion in Canvas. Avoid analytics that gather unnecessary personal information; use no public form requiring visitor contact details.
+- **Mistake and recovery:** If a reader follows a wrong or broken project link, ensure the card has a clear project name, a working repository destination, and a simple route back to the portfolio.
+- **Accessibility details:** Check text/background contrast, meaningful link labels, alternative text for any informative images, and permission to use photographs and fonts.
+
+## Discovery and measurement plan
+
+- **Search title:** Rachell Rivera | Business & Information Systems Portfolio
+- **Description:** NJIT Business & Information Systems student exploring data analytics, financial analysis, and business, with research and selected projects.
+- **Sharing channel:** LinkedIn, with a short introduction to my portfolio and an invitation to review my projects.
+- **Suggested link preview:** Site title, a short projects-oriented description, and a simple original branded image.
+- **What to measure:** Whether a new visitor can find and open a project repository on a phone without help. I can ask three classmates to attempt that task and record the number who succeed and where they get stuck in a simple spreadsheet. Optional later tool: privacy-conscious web analytics, after checking consent and data-collection requirements. **No results are claimed yet.**
+
+## AI review and decisions
+
+I asked AI to examine the existing plan, identify missing assignment requirements, and review one major choice at a time:
+
+1. **Layout decision — accept:** Keep a simple single-page, modernist portfolio because readers need fast access to evidence. I checked the actual HTML structure in the repository.
+2. **Framework suggestion — defer:** Do not rebuild the static portfolio in React just to use a framework. Its reusable components would be useful for more interactive work later. I checked the current site uses HTML/CSS and VitePress.
+3. **Privacy decision — accept:** Keep personal career reflection in Canvas instead of putting it on the public site; audit existing content for personal reflections.
+4. **Links decision — improve:** Connect each project card to its real source repository rather than linking only to general research sections. This is a planned content improvement, not a completed website change.
+
+I read and revised these suggestions against my goals rather than automatically accepting every AI proposal. These decisions are planning work, not a claim that all page changes or tests have been completed.
+
+## Actual GitHub peer feedback — Issue #1
+
+A classmate opened [Issue #1: Make the research sections in the README clickable](https://github.com/rachr23/ai-career-research/issues/1). They observed that the README lists sections as plain text and suggested direct links. **Decision: accept and implement**, because this makes it easier for recruiters and classmates to inspect evidence quickly. The README change should reference `#1` in the commit, then I will request that the reviewer retry the navigation before closing the issue.
+
+**Separate classmate story test still needed:** Ask a classmate to paraphrase Story 2 (finding a group project's code on a phone) and try its links; record their exact observation and the change I make. Do not report this as complete until the classmate actually tests it.
+
+## Remaining verification log
+
+| Item | Status |
+| --- | --- |
+| Portfolio plan and draft decisions | Documented |
+| Issue #1 README improvement | To implement and link to issue |
+| Actual React documentary viewing | Student to complete |
+| Keyboard and phone checks | Planned; results not yet recorded |
+| Real LinkedIn, résumé, and project links on the portfolio page | Need live verification and any corrections |
+| Group project repository link | Need the actual URL |
+| Classmate user-story test and reviewer retry | Requested/pending; no outcome claimed |
