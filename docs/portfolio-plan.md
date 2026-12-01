@@ -112,7 +112,7 @@ I read and revised these suggestions against my goals rather than automatically 
 
 ## Actual GitHub peer feedback — Issue #1
 
-A classmate opened [Issue #1: Make the research sections in the README clickable](https://github.com/rachr23/ai-career-research/issues/1). They observed that the README lists sections as plain text and suggested direct links. **Decision: accept and implement**, because this makes it easier for recruiters and classmates to inspect evidence quickly. The README change should reference `#1` in the commit, then I will request that the reviewer retry the navigation before closing the issue.
+A classmate opened [Issue #1: Make the research sections in the README clickable](https://github.com/rachr23/ai-career-research/issues/1). They observed that the README lists sections as plain text and suggested direct links. **Decision: implemented in commit [`cf11fdc`](https://github.com/rachr23/ai-career-research/commit/cf11fdc86ea48babcdfe2dedb10488c250156f75)**, because this makes it easier for recruiters and classmates to inspect evidence quickly. The README change references `#1` in the commit. The reviewer has been asked to retry the navigation before the issue is closed.
 
 **Separate classmate story test still needed:** Ask a classmate to paraphrase Story 2 (finding a group project's code on a phone) and try its links; record their exact observation and the change I make. Do not report this as complete until the classmate actually tests it.
 
@@ -121,7 +121,7 @@ A classmate opened [Issue #1: Make the research sections in the README clickable
 | Item | Status |
 | --- | --- |
 | Portfolio plan and draft decisions | Documented |
-| Issue #1 README improvement | To implement and link to issue |
+| Issue #1 README improvement | Implemented, linked to commit; reviewer retry pending |
 | Actual React documentary viewing | Student to complete |
 | Keyboard and phone checks | Planned; results not yet recorded |
 | Real LinkedIn, résumé, and project links on the portfolio page | Need live verification and any corrections |
