@@ -8,6 +8,8 @@ Career research and a portfolio documenting interests in business, data analytic
 - [Personal portfolio](https://rachr23.github.io/ai-career-research/portfolio/index.html)
 - [Portfolio Plan](https://rachr23.github.io/ai-career-research/portfolio-plan)
 
+- [Portfolio Build A/B](BUILD.md)
+
 ## Research sections
 
 - [Emerging AI careers](https://rachr23.github.io/ai-career-research/roles)
