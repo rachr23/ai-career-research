@@ -8,7 +8,7 @@
 - [Portfolio plan](docs/portfolio-plan.md)
 - [Peer review issue #3](https://github.com/rachr23/ai-career-research/issues/3)
 
-Links require successful deployment. Both layouts contain identical case study text and destinations. A uses a clean card grid; B uses editorial typography, asymmetry and contrasting colors. Both retain single-page navigation to isolate the visual comparison. The original portfolio is preserved.
+The student confirmed both published layouts opened successfully. Both layouts contain identical case study text and destinations. A uses a clean card grid; B uses editorial typography, asymmetry and contrasting colors. Both retain single-page navigation to isolate the visual comparison. The original portfolio is preserved.
 
 ## Setup
 
@@ -25,7 +25,7 @@ Run `npm install` and `npm run docs:dev` from the repository root. Open the port
 | Open all three repositories | Pending | Pending |
 | Navigate with keyboard and on phone | Pending | Pending |
 
-The existing plan and repository were inspected for the résumé filename, profile URLs and project links. Live browser and peer checks remain unverified.
+The existing plan and repository were inspected for the résumé filename, profile URLs and project links. Both live layouts opened successfully according to the student. Individual destination, mobile, keyboard and peer checks remain unconfirmed.
 
 ## Contributions and AI
 
@@ -35,4 +35,4 @@ The student chose the brand and portfolio direction, research focus and checkout
 
 Issue #3 requests an uncoached comparison and reviewer retry. No feedback or observed task results are claimed. Keep the issue open until feedback is reviewed, and contact Professor Williams if waiting.
 
-Provisional choice: A, consistent with the earlier modernist plan, because predictable navigation and project cards suit a busy recruiter. Confirm or revise after actual checks and peer review. The student must approve the final choice and contribution descriptions.
+Student's selected layout: B (Postmodernist). This revises the earlier modernist plan. A possible design rationale is that B offers a more distinctive editorial identity while preserving direct navigation and the same project evidence. The student has confirmed the preference, but the rationale and contribution descriptions still need confirmation; no peer preference is claimed.
