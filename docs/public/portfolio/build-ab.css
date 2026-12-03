@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+:root{font-family:system-ui,sans-serif;color:#20263a;background:#fcfbff;line-height:1.6}
+body{margin:0}
+header,main,footer{max-width:1100px;width:90%;margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.5rem 0;flex-wrap:wrap}
+nav,.links{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+a{color:#5940a0;text-underline-offset:.2em;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #bd6b00;outline-offset:4px}
+.logo{font-size:1.6rem;font-weight:800;text-decoration:none}
+.skip{position:absolute;left:1rem;top:-5rem;background:white;padding:1rem}
+.skip:focus{top:0}
+.hero{padding:4rem 0 3rem}
+h1{font-size:clamp(3rem,9vw,6rem);line-height:.95;letter-spacing:-.06em;margin:.5rem 0 1rem}
+h1 span,.tag{color:#6847b7}
+.tag{font-size:.8rem;font-weight:750;text-transform:uppercase;letter-spacing:.08em}
+h2{font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.2}
+section{padding:2rem 0;border-top:1px solid #ddd7eb}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+article{padding:1.5rem;background:#f1edf9;border:1px solid #ddd7eb;border-radius:1rem}
+article:last-child{grid-column:1/-1}
+.links a{display:inline-block;padding:.5rem .75rem;border:1px solid currentColor;border-radius:.4rem;font-weight:650}
+footer{padding:2rem 0}
+.version-b{background:#f5f0e5;color:#23221f}
+.version-b header{border-bottom:3px solid #23221f}
+.version-b a,.version-b .tag,.version-b h1 span{color:#8a321c}
+.version-b .hero{padding:3rem 0;background:#e8ddc8;border-bottom:3px solid #23221f;padding-inline:clamp(1rem,5vw,4rem)}
+.version-b h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(3rem,11vw,8rem)}
+.version-b .projects{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.version-b article{background:transparent;border:0;border-top:5px solid #8a321c;border-radius:0;padding:1rem 0}
+.version-b article:first-child{grid-column:span 2}
+.version-b article:last-child{grid-column:2/-1}
+.version-b .links a{border-radius:0}
+@media(max-width:700px){.projects,.version-b .projects{grid-template-columns:1fr}.version-b article:first-child,.version-b article:last-child{grid-column:auto}.hero{padding:2rem 0}nav{font-size:.9rem}}
