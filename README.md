@@ -5,7 +5,7 @@ Career research and a portfolio documenting interests in business, data analytic
 ## Live website
 
 - [Career research and documentation](https://rachr23.github.io/ai-career-research/)
-- [Personal portfolio](https://rachr23.github.io/ai-career-research/portfolio/index.html)
+- [Personal portfolio — Version A](https://rachr23.github.io/ai-career-research/portfolio/build-a.html)
 - [Portfolio Plan](https://rachr23.github.io/ai-career-research/portfolio-plan)
 
 - [Portfolio Build A/B](BUILD.md)
